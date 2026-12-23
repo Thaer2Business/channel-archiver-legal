@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Channel Archiver for Telegram Web</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f2f5f1;
+        --card: #ffffff;
+        --ink: #1b2a25;
+        --muted: #566b61;
+        --line: #dee5dc;
+        --accent: #2f5d50;
+        --accent-soft: #e7f0ea;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0e1412;
+          --card: #151d1a;
+          --ink: #e8eeea;
+          --muted: #93a49c;
+          --line: #24302b;
+          --accent: #8fc3ae;
+          --accent-soft: #1e2b26;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 32px 16px 64px;
+        font: 15px/1.65 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 32px 36px;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 20px;
+        margin-bottom: 24px;
+      }
+      .eyebrow {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--accent);
+        background: var(--accent-soft);
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 12px;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 28px;
+        letter-spacing: -0.02em;
+      }
+      .updated {
+        margin: 0;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      h2 {
+        margin: 28px 0 10px;
+        font-size: 18px;
+        letter-spacing: -0.01em;
+      }
+      p,
+      li {
+        margin: 0 0 12px;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 13px;
+        background: var(--accent-soft);
+        padding: 2px 6px;
+        border-radius: 6px;
+      }
+      .summary {
+        background: var(--accent-soft);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 16px 18px;
+        margin: 18px 0 24px;
+      }
+      .summary p:last-child {
+        margin-bottom: 0;
+      }
+      a {
+        color: var(--accent);
+      }
+      footer {
+        margin-top: 32px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        font-size: 13px;
+        color: var(--muted);
+      }
+      @media (max-width: 600px) {
+        main {
+          padding: 22px 18px;
+        }
+        h1 {
+          font-size: 23px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="eyebrow">Channel Archiver for Telegram Web</span>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Effective date: December 23, 2026</p>
+      </header>
+
+      <div class="summary">
+        <p>
+          <strong>Short version:</strong> All chat scanning, media downloading,
+          exporting, and history logging run strictly on your device. We do not
+          operate a backend server, collect analytics, show ads, or sell user
+          data. The only external network request the extension ever makes is
+          verifying an optional paid license key with Payhip when you choose to
+          activate one.
+        </p>
+      </div>
+
+      <h2>1. Data We Do Not Collect</h2>
+      <p>
+        Channel Archiver for Telegram Web does <strong>not</strong> collect,
+        store on external servers, or transmit:
+      </p>
+      <ul>
+        <li>Your Telegram phone number, login codes, passwords, or auth keys.</li>
+        <li>Your messages, captions, contacts, channel names, or media files.</li>
+        <li>Your browsing history outside of Telegram Web K tabs.</li>
+        <li>Analytics, crash telemetry, advertising identifiers, or tracking cookies.</li>
+      </ul>
+
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>
+        To provide its archiving features, the extension stores the following
+        data inside your browser profile (using <code>chrome.storage.local</code>
+        and IndexedDB) and your chosen Downloads folder:
+      </p>
+      <ul>
+        <li>
+          <strong>Message &amp; file inventory:</strong> Metadata for scanned
+          chats and downloaded file statuses, so resumed runs skip already-saved
+          files.
+        </li>
+        <li>
+          <strong>Settings:</strong> File naming mode, naming template, export
+          folder name, save method, concurrency, and export dialog options.
+        </li>
+        <li>
+          <strong>Activity history:</strong> A capped local log (up to 200
+          entries) of completed scans, downloads, archive builds, and license
+          actions. You can export, import, or clear this log at any time from the
+          side panel.
+        </li>
+        <li>
+          <strong>Plan status:</strong> Local timestamps for the free-tier
+          rolling 24-hour quota and, if activated, your paid license key with
+          its last verification time and offline grace expiry.
+        </li>
+        <li>
+          <strong>Downloaded archives:</strong> Media files, caption notes,
+          <code>messages.html</code>, <code>result.json</code>, and
+          <code>captions.csv</code> saved to your local Downloads folder.
+        </li>
+      </ul>
+      <p>
+        Removing the extension deletes its browser-profile storage. Files
+        already saved to your Downloads folder remain on your computer until you
+        delete them.
+      </p>
+
+      <h2>3. Optional Paid License Verification (Payhip)</h2>
+      <p>
+        If you choose to purchase the optional paid plan, payment is processed
+        externally by <strong>Payhip</strong> (and its connected payment
+        processors such as PayPal or card networks). We do not receive or store
+        your payment card details.
+      </p>
+      <p>
+        When you paste a license key into the extension and click
+        <strong>Activate</strong> (and at most once per 24 hours afterward to
+        check for refunds or revocations), the extension sends only that license
+        key via HTTPS to:
+      </p>
+      <p><code>https://payhip.com/api/v2/license/verify</code></p>
+      <p>
+        No chat metadata, URLs, filenames, or browsing activity are included in
+        that request. Payhip's handling of purchase and license data is governed
+        by <a href="https://payhip.com/privacy" target="_blank" rel="noopener">Payhip's Privacy Policy</a>.
+      </p>
+
+      <h2>4. Permissions We Request</h2>
+      <ul>
+        <li><code>storage</code> &amp; <code>unlimitedStorage</code>: Store settings, quota state, activity history, and large channel inventories locally.</li>
+        <li><code>downloads</code>: Place and verify exported files inside organized archive sub-folders in your Downloads directory.</li>
+        <li><code>sidePanel</code> &amp; <code>activeTab</code>: Display the archiver panel beside your active Telegram Web tab.</li>
+        <li><code>web.telegram.org</code> &amp; <code>webk.telegram.org</code>: Read open Telegram Web K chats and trigger downloads through your existing browser session. Content scripts run on Web K paths only (<code>/k*</code> and <code>webk.telegram.org/*</code>).</li>
+        <li><code>payhip.com/api/v2/license/verify*</code>: Verify optional paid license keys only.</li>
+      </ul>
+
+      <h2>5. Remote Code</h2>
+      <p>
+        This extension does not load or execute remote JavaScript or WebAssembly.
+        All executable code is packaged inside the extension bundle reviewed by
+        the browser store.
+      </p>
+
+      <h2>6. Independence Disclaimer</h2>
+      <p>
+        Channel Archiver for Telegram Web is an independent third-party tool and
+        is not affiliated with, endorsed by, or sponsored by Telegram.
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        If our privacy practices change, we will update this page and revise the
+        effective date above. Material changes affecting data handling will be
+        reflected in the store listing before or when the updated extension
+        ships.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>
+        For privacy questions, support, or data-related requests, contact:
+        <a href="mailto:thaer2business@gmail.com">thaer2business@gmail.com</a>
+      </p>
+
+      <footer>
+        Channel Archiver for Telegram Web · Terms &amp; Refund Policy:
+        <a href="./terms-and-refund.html">terms-and-refund.html</a>
+      </footer>
+    </main>
+  </body>
+</html>
