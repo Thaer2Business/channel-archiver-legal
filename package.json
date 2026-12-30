@@ -1,0 +1,5 @@
+{
+  "name": "channel-archiver-api",
+  "private": true,
+  "type": "module"
+}
