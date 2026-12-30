@@ -202,38 +202,51 @@
         When you paste a license key into the extension and click
         <strong>Activate</strong> (and at most once per 24 hours afterward to
         check for refunds or revocations), the extension sends only that license
-        key via HTTPS to:
+        key via HTTPS to our verification proxy at
+        <code>https://channel-archiver-legal.vercel.app/api/verify-license</code>,
+        which forwards it to Payhip without storing secret keys in the extension.
       </p>
-      <p><code>https://payhip.com/api/v2/license/verify</code></p>
       <p>
         No chat metadata, URLs, filenames, or browsing activity are included in
         that request. Payhip's handling of purchase and license data is governed
         by <a href="https://payhip.com/privacy" target="_blank" rel="noopener">Payhip's Privacy Policy</a>.
       </p>
 
-      <h2>4. Permissions We Request</h2>
+      <h2>4. Optional Support, Feedback &amp; Refund Requests</h2>
+      <p>
+        If you voluntarily submit the in-extension <strong>Support &amp;
+        feedback</strong> form (for help, a bug report, feedback, or a 7-day
+        refund request), the extension sends only what you enter — your topic,
+        email address, message, optional license key, and browser/version label
+        — via HTTPS to <code>https://channel-archiver-legal.vercel.app/api/support</code>.
+        That endpoint forwards your submission solely to our private support
+        alert channel so we can respond to you by email. No Telegram messages,
+        channel names, or downloaded files are ever included.
+      </p>
+
+      <h2>5. Permissions We Request</h2>
       <ul>
         <li><code>storage</code> &amp; <code>unlimitedStorage</code>: Store settings, quota state, activity history, and large channel inventories locally.</li>
         <li><code>downloads</code>: Place and verify exported files inside organized archive sub-folders in your Downloads directory.</li>
         <li><code>sidePanel</code> &amp; <code>activeTab</code>: Display the archiver panel beside your active Telegram Web tab.</li>
         <li><code>web.telegram.org</code> &amp; <code>webk.telegram.org</code>: Read open Telegram Web K chats and trigger downloads through your existing browser session. Content scripts run on Web K paths only (<code>/k*</code> and <code>webk.telegram.org/*</code>).</li>
-        <li><code>payhip.com/api/v2/license/verify*</code>: Verify optional paid license keys only.</li>
+        <li><code>channel-archiver-legal.vercel.app/api/*</code>: Verify optional paid license keys and deliver voluntary support/refund form messages via our serverless proxy without storing secret keys in the extension.</li>
       </ul>
 
-      <h2>5. Remote Code</h2>
+      <h2>6. Remote Code</h2>
       <p>
         This extension does not load or execute remote JavaScript or WebAssembly.
         All executable code is packaged inside the extension bundle reviewed by
         the browser store.
       </p>
 
-      <h2>6. Independence Disclaimer</h2>
+      <h2>7. Independence Disclaimer</h2>
       <p>
         Channel Archiver for Telegram Web is an independent third-party tool and
         is not affiliated with, endorsed by, or sponsored by Telegram.
       </p>
 
-      <h2>7. Changes to This Policy</h2>
+      <h2>8. Changes to This Policy</h2>
       <p>
         If our privacy practices change, we will update this page and revise the
         effective date above. Material changes affecting data handling will be
@@ -241,7 +254,7 @@
         ships.
       </p>
 
-      <h2>8. Contact</h2>
+      <h2>9. Contact</h2>
       <p>
         For privacy questions, support, or data-related requests, contact:
         <a href="mailto:thaer2business@gmail.com">thaer2business@gmail.com</a>
